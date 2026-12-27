@@ -30,7 +30,7 @@ redirect_from:
 <figure>
 <svg viewBox="0 0 480 314" role="img" aria-labelledby="art-title art-desc" xmlns="http://www.w3.org/2000/svg">
 <title id="art-title">Geometry, spectra and symmetry</title>
-<desc id="art-desc">An angular conformal interface with radial quantization contours, a schematic exceptional-point spectral collision, and a small quiver. The illustration represents research themes, not numerical results.</desc>
+<desc id="art-desc">A cusped conformal interface between two field theories, crossed by topological lines. Concentric contours represent radial quantization. A schematic spectral collision and the radial evolution of a rank-two logarithmic multiplet illustrate exceptional points.</desc>
 <defs>
   <linearGradient id="field" x1="0" y1="0" x2="1" y2="1">
     <stop stop-color="#1c5146"/><stop offset="1" stop-color="#102e29"/>
@@ -44,9 +44,6 @@ redirect_from:
   <radialGradient id="halo">
     <stop stop-color="#f7d59f" stop-opacity=".23"/><stop offset="1" stop-color="#f7d59f" stop-opacity="0"/>
   </radialGradient>
-  <marker id="quiver-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
-    <path d="M1 1 7 4 1 7" fill="none" stroke="#a8d7c5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  </marker>
 </defs>
 <rect width="480" height="314" fill="url(#field)"/>
 <path d="M0 0H88L203 155 77 314H0Z" fill="url(#wedge)"/>
@@ -56,14 +53,13 @@ redirect_from:
   <circle cx="203" cy="155" r="58" opacity=".18"/>
   <circle cx="203" cy="155" r="98" opacity=".14"/>
   <circle cx="203" cy="155" r="139" opacity=".11"/>
-  <path d="M203 155 289 102M203 155 290 209" opacity=".15" stroke-dasharray="3 5"/>
 </g>
 <!-- Generalized symmetry lines, joining at the conformal interface -->
 <g fill="none" stroke-linecap="round" stroke-width="1.55">
   <path d="M19 65C70 65 91 103 135 63S212 36 251 36" stroke="#b4e6d3" opacity=".57"/>
   <path d="M19 246C65 246 85 219 122 257S179 279 253 271" stroke="#b4e6d3" opacity=".57"/>
-  <path d="M20 123C61 124 86 149 123 155" stroke="#b4e6d3" opacity=".43" stroke-dasharray="3 5"/>
 </g>
+<text x="29" y="56" fill="#cae7da" opacity=".81" font-family="system-ui,sans-serif" font-size="10" letter-spacing="1.4">TDL</text>
 <!-- Two rays meeting at a cusp -->
 <path d="M88 0 203 155 77 314" stroke="#f3cc91" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
 <path d="M176 118A46 46 0 0 0 174 191" stroke="#f3cc91" stroke-width="1.1" fill="none" opacity=".82"/>
@@ -78,26 +74,22 @@ redirect_from:
 <g transform="translate(299 52)">
   <path d="M0 111V12M0 62H152" stroke="#a8d7c5" stroke-opacity=".28" stroke-width=".85" fill="none"/>
   <g fill="none" stroke-linecap="round" stroke-width="2">
-    <path d="M9 22C43 26 60 34 82 62M9 102C43 98 60 90 82 62" stroke="#c2e9d9"/>
-    <path d="M82 62C102 37 124 27 145 22M82 62C102 87 124 97 145 102" stroke="#f3cc91" stroke-dasharray="3.2 5" opacity=".86"/>
+    <path d="M9 22Q82 42 82 62M9 102Q82 82 82 62" stroke="#c2e9d9"/>
+    <path d="M82 62Q82 41 145 22M82 62Q82 83 145 102" stroke="#f3cc91" stroke-dasharray="3.2 5" opacity=".86"/>
   </g>
   <circle cx="82" cy="62" r="11" fill="url(#halo)"/><circle cx="82" cy="62" r="3.5" fill="#fbedc4"/>
-  <text x="82" y="38" text-anchor="middle" fill="#f3cc91" font-family="system-ui,sans-serif" font-size="11" letter-spacing=".9">EP</text>
+  <text x="94" y="61" text-anchor="start" fill="#f3cc91" font-family="system-ui,sans-serif" font-size="11" letter-spacing=".9">EP</text>
 </g>
 <path d="M300 186H450" stroke="#b8dece" stroke-opacity=".16"/>
-<!-- A compact massive-quiver motif -->
-<g transform="translate(304 225)" fill="none" stroke="#a8d7c5" stroke-width="1.45" stroke-linecap="round">
-  <path d="M12 6Q39 -7 62 6" marker-end="url(#quiver-arrow)"/>
-  <path d="M59 17Q38 30 14 17" marker-end="url(#quiver-arrow)"/>
-  <path d="M79 6Q103 -7 126 6" marker-end="url(#quiver-arrow)"/>
-  <path d="M123 17Q103 30 80 17" marker-end="url(#quiver-arrow)"/>
-  <path d="M72 4C52 -26 92 -26 72 4" stroke="#f3cc91" stroke-width="1.3" opacity=".86"/>
-  <circle cx="5" cy="11" r="6.5" fill="#18453c"/>
-  <circle cx="71" cy="11" r="7.3" fill="#f3cc91" stroke="#f3cc91"/>
-  <circle cx="135" cy="11" r="6.5" fill="#18453c"/>
+<!-- Radial evolution of a rank-two logarithmic pair -->
+<g text-anchor="middle" font-family="Georgia,'Times New Roman',serif" fill="#e6f2e9" font-size="15.5">
+  <text x="375" y="213" font-family="system-ui,sans-serif" font-size="9.8" letter-spacing="1.6" fill="#b8dece">LOGARITHMIC PAIR</text>
+  <text x="375" y="237"><tspan font-style="italic">D</tspan> = Δ<tspan font-style="italic">I</tspan> + <tspan font-style="italic">N</tspan></text>
+  <text x="375" y="258"><tspan font-style="italic">N</tspan>² = 0, <tspan font-style="italic">N</tspan> ≠ 0</text>
+  <text x="375" y="282" font-size="14.5"><tspan font-style="italic">e</tspan><tspan font-size="10" baseline-shift="super">−tD</tspan> = <tspan font-style="italic">e</tspan><tspan font-size="10" baseline-shift="super">−tΔ</tspan>(<tspan font-style="italic">I</tspan> − <tspan font-style="italic">tN</tspan>)</text>
 </g>
 </svg>
-<figcaption>Conformal interfaces, cusp geometry, spectral collisions and massive quivers.</figcaption>
+<figcaption>Conformal interfaces, topological lines and logarithmic cusp spectra.</figcaption>
 </figure>
 </section>
 <section class="band" id="selected" aria-labelledby="papers-heading">
